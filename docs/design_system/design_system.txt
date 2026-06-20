@@ -1,0 +1,66 @@
+DESIGN SYSTEM
+
+Visual style:
+Premium relationship guidance / emotional wellness app.
+
+Tone:
+Mature, warm, calm, trustworthy, elegant, modern, emotionally intelligent.
+
+Background:
+Warm ivory / soft off-white.
+
+Primary color:
+Deep plum / premium purple.
+
+Secondary color:
+Muted lavender.
+
+Accent:
+Soft champagne / warm highlight.
+
+Typography:
+Clean modern sans-serif.
+Use a style similar to Plus Jakarta Sans if possible.
+
+Cards:
+Rounded corners.
+Soft shadow.
+Subtle border.
+Warm white surface.
+Generous internal padding.
+
+Buttons:
+Primary buttons use deep plum fill with white text.
+Secondary buttons use soft lavender or light outlined style.
+Rounded corners.
+
+Icons:
+Use clean consistent line icons.
+No broken icons.
+No random glyph icons.
+
+Bottom navigation:
+Use only on main app screens:
+- Home
+- Chat
+- Programs
+- Review
+- Profile
+
+Do not use bottom navigation on:
+- Login
+- Create Account
+- Forgot Password
+- Review Submission
+- Review Detail
+- Program Detail
+- Legal pages
+- Help pages
+- Community post creation
+
+Use back arrows on subpages.
+
+Important:
+The Flutter UI must visually match the approved Figma design as closely as possible.
+Do not redesign creatively.
+Do not create a new style.

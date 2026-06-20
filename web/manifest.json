@@ -1,0 +1,10 @@
+{
+  "name": "Reconnect",
+  "short_name": "Reconnect",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#FBF8F3",
+  "theme_color": "#4C1764",
+  "description": "Reconnect with Georgia Sterling",
+  "orientation": "portrait-primary"
+}

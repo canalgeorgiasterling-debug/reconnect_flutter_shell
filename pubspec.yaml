@@ -1,0 +1,16 @@
+name: reconnect_flutter_shell
+description: Static Flutter UI shell for Reconnect with Georgia Sterling.
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/figma_exports/

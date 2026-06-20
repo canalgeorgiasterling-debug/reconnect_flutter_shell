@@ -1,0 +1,33 @@
+DELIVERY CHECKLIST
+
+The Flutter UI delivery must include:
+
+1. Valid Flutter project
+2. pubspec.yaml at root
+3. lib/main.dart
+4. All visual screens recreated from Figma
+5. Clean reusable components
+6. Mobile responsive layout
+7. Scrollable long pages
+8. Bottom navigation on main screens only
+9. Back arrows on subpages
+10. No broken icons
+11. No missing screens
+12. No placeholder text
+13. No coming soon messages
+14. No backend required
+15. No Firebase required
+16. No payment integration required
+17. No AI integration required
+18. Must run successfully
+19. Must be uploadable to GitHub
+20. Must be importable into Dreamflow
+
+Before delivery, confirm:
+- App opens without errors
+- Navigation works between pages
+- UI matches Figma closely
+- Text is readable
+- Buttons are not cut off
+- Bottom nav does not cover content
+- Long pages scroll correctly

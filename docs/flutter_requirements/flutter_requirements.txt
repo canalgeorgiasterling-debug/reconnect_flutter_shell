@@ -1,0 +1,62 @@
+FLUTTER STATIC UI REQUIREMENTS
+
+Goal:
+Create a static Flutter UI shell based on the approved Figma design.
+
+This phase is visual UI only.
+
+Do not implement:
+- Firebase
+- Authentication logic
+- Payment logic
+- RevenueCat
+- AI responses
+- Database logic
+- Push notifications
+- Real uploads
+- Real user accounts
+
+Required:
+- Flutter project
+- pubspec.yaml at the root
+- lib/main.dart
+- clean folder structure
+- reusable components
+- real Flutter widgets, not flat images
+- real buttons
+- real text fields
+- real scrollable pages
+- real bottom navigation
+- real page navigation
+- responsive mobile layout
+- must run in Flutter web preview
+- must be ready to import into Dreamflow through GitHub
+
+Recommended structure:
+lib/
+├── main.dart
+├── theme/
+├── components/
+├── pages/
+├── models/
+└── data/
+
+Reusable components:
+- AppScaffold
+- PremiumCard
+- PrimaryButton
+- SecondaryButton
+- BottomNav
+- AppTextField
+- Badge
+- NoticeCard
+- MenuRow
+- ProgramCard
+- ReviewPackageCard
+- SubscriptionPlanCard
+
+Important:
+The Flutter code should be clean and easy to edit later in Dreamflow.
+Avoid unnecessary dependencies.
+Avoid complex architecture.
+Avoid monorepo structure.

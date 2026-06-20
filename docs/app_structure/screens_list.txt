@@ -1,0 +1,56 @@
+APP SCREENS LIST
+
+Auth Flow:
+1. Welcome
+2. Login
+3. Create Account
+4. Forgot Password
+
+Main App:
+5. Home / Dashboard
+6. Chat
+7. Conversation History
+
+Georgia Review:
+8. Georgia Review
+9. Review — Deep Card
+10. Submission — Step 1
+11. Submission — Step 2
+12. Submission — Step 3
+13. Review Confirmation
+14. Review History
+15. Review Detail
+16. Review Detail — Done
+
+Guided Programs:
+17. Guided Programs
+18. Programs — Continued
+19. 30 Days to Reconnect
+20. Recovery After Breakup
+21. Marriage Reset
+22. No Contact Clarity
+23. Self-Worth Rebuild
+
+Profile & Account:
+24. Profile / Settings
+25. Profile — Continued
+26. Personal Information
+27. Subscription Plans
+28. Plans — Deep Card
+29. Saved Reflections
+30. Georgia’s Insights
+31. Notifications
+
+Legal & Support:
+32. Privacy & Security
+33. Privacy Policy
+34. Privacy Policy — Continued
+35. Terms of Service
+36. Terms — Continued
+37. Help Center
+38. About Reconnect
+39. Delete Account
+
+Community:
+40. Community
+41. Write a Reflection

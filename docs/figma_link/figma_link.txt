@@ -1,0 +1,11 @@
+FIGMA DESIGN LINK
+
+Project:
+Reconnect Premium UI Design — Approved Visual Shell
+
+Figma link:
+https://www.figma.com/design/d00cB46M8wcvdH0JyIQoel/Reconnect-Premium-UI-Design-%E2%80%94-Approved-Visual-Shell?node-id=0-1&t=Ik93pZVsM3XsUVy8-1
+
+Notes:
+This Figma file is the approved visual source of truth for the Reconnect with Georgia Sterling app.
+The Flutter UI should match this Figma design as closely as possible.
